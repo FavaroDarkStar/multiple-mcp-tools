@@ -1,0 +1,16 @@
+Total Revenue Report
+====================
+
+File: sales.csv
+Date Range: 2024-01-01
+
+Total Revenue: $71.33
+
+Breakdown by Product:
+- shampoo: $10.99
+- soap: $5.49
+- toothpaste: $3.99
+- rice: $22.90
+- beans: $27.96 (4 units at $6.99 each)
+
+Total Transactions: 8

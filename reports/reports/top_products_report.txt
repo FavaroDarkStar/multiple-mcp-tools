@@ -1,0 +1,17 @@
+Top 5 Most Sold Products Report
+================================
+
+Based on sales data from sales.csv:
+
+Rank | Product     | Total Sold
+-----|-------------|------------
+1    | beans       | 4
+2    | shampoo     | 1
+3    | soap        | 1
+4    | toothpaste  | 1
+5    | rice        | 1
+
+Summary:
+- Total unique products: 5
+- Total sales transactions: 8
+- Best selling product: beans (4 units sold)

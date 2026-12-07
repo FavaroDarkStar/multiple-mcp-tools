@@ -1,7 +1,7 @@
 {
   "name": "multiple-mcp-tools",
   "version": "1.0.0",
-  "description": "LangGraph agent that wraps SerpAPI Google Trends as a LangChain tool to answer video content strategy questions",
+  "description": "Projeto de estudos UniPDS (Engenharia de Software com IA Aplicada) — disciplina MCP, módulo 2. Agente LangGraph com tools MCP (MongoDB, filesystem) e CSV→JSON.",
   "type": "module",
   "main": "src/index.ts",
   "scripts": {
@@ -14,9 +14,13 @@
     "docker:infra:logs": "docker compose logs -f"
   },
   "keywords": [
+    "mcp",
+    "model-context-protocol",
     "langchain",
-    "prompt-chaining",
-    "openrouter"
+    "langgraph",
+    "mongodb",
+    "openrouter",
+    "unipds"
   ],
   "author": "erickwendel",
   "license": "MIT",

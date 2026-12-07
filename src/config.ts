@@ -22,7 +22,13 @@ export const config: ModelConfig = {
   httpReferer: '',
   xTitle: 'IA Devs - Transforming Services into Tools',
   models: [
-    'arcee-ai/trinity-large-preview:free',
+    'nvidia/nemotron-3.5-super-vl:free',
+    // 'liquid/lfm-3-1.7b:free'
+    // 'respan/span-01-lite:free'
+    // 'nvidia/nemotron-3.5-lightning:free'
+    // 'google/gemma-4-26b-a4b-it:free',
+    // 'stealth/tinsel-alpha' //mais ou menos
+    // 'particle-ai/particle-1:free'
   ],
   provider: {
     sort: {
@@ -31,5 +37,5 @@ export const config: ModelConfig = {
     },
   },
   temperature: 0.7,
-  maxTokens: 2048,
+  maxTokens: 256000,
 };
